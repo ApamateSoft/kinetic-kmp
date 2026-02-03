@@ -1,0 +1,26 @@
+CREATE TABLE CheckPoint (
+    id INTEGER NOT NULL PRIMARY KEY AUTOINCREMENT,
+    routeId TEXT NOT NULL,
+    latitude REAL NOT NULL,
+    longitude REAL NOT NULL,
+    altitude REAL NOT NULL,
+    speed REAL NOT NULL,
+    distance REAL NOT NULL,
+    avgSpeed REAL NOT NULL,
+    unixTime INTEGER NOT NULL,
+    FOREIGN KEY (routeId) REFERENCES Route(id) ON DELETE CASCADE
+);
+
+CREATE INDEX checkPoint_routeId ON CheckPoint(routeId);
+
+insert:
+INSERT INTO CheckPoint(routeId, latitude, longitude, altitude, speed, distance, avgSpeed, unixTime) VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+
+selectByRouteId:
+SELECT * FROM CheckPoint WHERE routeId = ? ORDER BY unixTime ASC;
+
+deleteAll:
+DELETE FROM CheckPoint;
+
+deleteByRouteId:
+DELETE FROM CheckPoint WHERE routeId = ?;

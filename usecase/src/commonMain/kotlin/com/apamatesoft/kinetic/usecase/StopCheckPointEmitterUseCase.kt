@@ -1,0 +1,23 @@
+package com.apamatesoft.kinetic.usecase
+
+import com.apamatesoft.kinetic.contract.emitter.CheckPointEmitter
+
+/**
+ * Use case for stopping the CheckPoint emitter.
+ * 
+ * This use case stops the checkpoint emitter and cleans up resources
+ * when route tracking needs to be terminated.
+ * 
+ * @property checkPointEmitter Emitter for checkpoint data
+ */
+class StopCheckPointEmitterUseCase(
+    private val checkPointEmitter: CheckPointEmitter
+) {
+
+    /**
+     * Stops the checkpoint emitter.
+     */
+    operator fun invoke() {
+        checkPointEmitter.stop()
+    }
+}

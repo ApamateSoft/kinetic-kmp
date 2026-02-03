@@ -1,0 +1,33 @@
+CREATE TABLE Route (
+    id TEXT NOT NULL PRIMARY KEY,
+    distance REAL NOT NULL DEFAULT 0.0,
+    duration INTEGER NOT NULL DEFAULT 0,
+    avgSpeed REAL NOT NULL DEFAULT 0.0,
+    maxSpeed REAL NOT NULL DEFAULT 0.0,
+    elevationGain REAL NOT NULL DEFAULT 0.0,
+    elevationLoss REAL NOT NULL DEFAULT 0.0,
+    movingTime INTEGER NOT NULL DEFAULT 0,
+    minAltitude REAL NOT NULL DEFAULT 0.0,
+    maxAltitude REAL NOT NULL DEFAULT 0.0,
+    createdAt INTEGER NOT NULL
+);
+
+insert:
+INSERT OR REPLACE INTO Route(id, distance, duration, avgSpeed, maxSpeed, elevationGain, elevationLoss, movingTime, minAltitude, maxAltitude, createdAt) 
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+selectById:
+SELECT * FROM Route WHERE id = ?;
+
+selectAll:
+SELECT * FROM Route ORDER BY createdAt DESC;
+
+deleteAll:
+DELETE FROM Route;
+
+update:
+UPDATE Route SET distance = ?, duration = ?, avgSpeed = ?, maxSpeed = ?, elevationGain = ?, elevationLoss = ?, movingTime = ?, minAltitude = ?, maxAltitude = ? 
+WHERE id = ?;
+
+deleteById:
+DELETE FROM Route WHERE id = ?;

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kinetic</string>
+    <string name="app_version_label">Version</string>
+
+    <!-- InfoDialog -->
+    <string name="info_dialog_confirm">OK</string>
+    <string name="info_dialog_cancel">Cancel</string>
+
+    <!-- Home Screen -->
+    <string name="home_welcome">Welcome to Kinetic</string>
+    <string name="home_drawer_history">History</string>
+    <string name="menu_description">Menu</string>
+    <string name="unit_km_h">Km/h</string>
+
+    <!-- History Screen -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No routes saved yet</string>
+    <string name="history_count">You have %d routes</string>
+    <string name="history_delete_title">Delete Route</string>
+    <string name="history_delete_message">Are you sure you want to delete this route? This action cannot be undone.</string>
+    <string name="history_delete_confirm">Delete</string>
+    <string name="history_delete_cancel">Cancel</string>
+    <string name="history_distance_format">%s km</string>
+    <string name="history_duration_format">%s</string>
+
+    <!-- Route Details Screen -->
+    <string name="route_details_title">Route Details</string>
+    <string name="route_details_distance">Distance</string>
+    <string name="route_details_duration">Duration</string>
+    <string name="route_details_avg_speed">Avg Speed</string>
+    <string name="route_details_max_speed">Max Speed</string>
+    <string name="route_details_elevation_gain">Elevation Gain</string>
+    <string name="route_details_elevation_loss">Elevation Loss</string>
+    <string name="route_details_moving_time">Moving Time</string>
+    <string name="route_details_min_altitude">Min Altitude</string>
+    <string name="route_details_max_altitude">Max Altitude</string>
+    <string name="unit_km">km</string>
+    <string name="unit_m">m</string>
+    <string name="unit_km_h_label">km/h</string>
+
+    <!-- Charts -->
+    <string name="chart_speed_profile">Speed Profile</string>
+    <string name="chart_altitude_profile">Altitude Profile</string>
+    <string name="chart_label_speed">Speed</string>
+    <string name="chart_label_altitude">Altitude</string>
+    <string name="chart_label_time">Time</string>
+    <string name="chart_label_avg">Avg</string>
+
+    <!-- GPS Error Dialogs -->
+    <string name="gps_off_title">GPS Disabled</string>
+    <string name="gps_off_message">Please enable GPS to start tracking your route.</string>
+    <string name="gps_permission_denied_title">GPS Permission Required</string>
+    <string name="gps_permission_denied_message">GPS permission is required to track your route. Please grant the permission in app settings.</string>
+    <string name="gps_permission_open_settings">Open Settings</string>
+    <string name="no_gps_hardware_title">GPS Not Available</string>
+    <string name="no_gps_hardware_message">Your device does not have GPS hardware. Route tracking is not available.</string>
+</resources>
